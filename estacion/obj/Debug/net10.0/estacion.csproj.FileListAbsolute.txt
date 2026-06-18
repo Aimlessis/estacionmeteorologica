@@ -1,0 +1,14 @@
+/home/ism/projects/estacionmeteorologica/estacion/bin/Debug/net10.0/estacion
+/home/ism/projects/estacionmeteorologica/estacion/bin/Debug/net10.0/estacion.deps.json
+/home/ism/projects/estacionmeteorologica/estacion/bin/Debug/net10.0/estacion.runtimeconfig.json
+/home/ism/projects/estacionmeteorologica/estacion/bin/Debug/net10.0/estacion.dll
+/home/ism/projects/estacionmeteorologica/estacion/bin/Debug/net10.0/estacion.pdb
+/home/ism/projects/estacionmeteorologica/estacion/obj/Debug/net10.0/estacion.GeneratedMSBuildEditorConfig.editorconfig
+/home/ism/projects/estacionmeteorologica/estacion/obj/Debug/net10.0/estacion.AssemblyInfoInputs.cache
+/home/ism/projects/estacionmeteorologica/estacion/obj/Debug/net10.0/estacion.AssemblyInfo.cs
+/home/ism/projects/estacionmeteorologica/estacion/obj/Debug/net10.0/estacion.csproj.CoreCompileInputs.cache
+/home/ism/projects/estacionmeteorologica/estacion/obj/Debug/net10.0/estacion.dll
+/home/ism/projects/estacionmeteorologica/estacion/obj/Debug/net10.0/refint/estacion.dll
+/home/ism/projects/estacionmeteorologica/estacion/obj/Debug/net10.0/estacion.pdb
+/home/ism/projects/estacionmeteorologica/estacion/obj/Debug/net10.0/estacion.genruntimeconfig.cache
+/home/ism/projects/estacionmeteorologica/estacion/obj/Debug/net10.0/ref/estacion.dll
